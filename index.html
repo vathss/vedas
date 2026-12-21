@@ -197,33 +197,22 @@
   <main class="relative overflow-x-clip">
 
     <!-- 0. STICKY TOP URGENCY BAR -->
-    <div class="sticky top-0 z-40 bg-temple text-cream shadow-divine border-b border-gold/20">
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5 px-3 py-2 text-center sm:gap-x-4">
-        <span class="font-serif text-base font-bold tracking-wide text-gold-bright pr-1 border-r border-gold/30">Vedas</span>
-        <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold md:text-xs">
-          <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
+      <div class="mx-auto flex max-w-6xl items-center justify-center gap-4 px-4 py-2.5 text-center">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-gold-bright">
+          <svg class="h-4 w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
           </svg>
-          Offer ends in
+          OFFER ENDS IN
         </span>
 
-        <div class="flex items-center gap-1.5" aria-label="Offer countdown timer">
-          <div class="flex flex-col items-center rounded-lg bg-maroon-deep/85 font-mono font-bold text-gold shadow-inner min-w-[34px] px-1.5 py-1 text-xs sm:text-sm border border-gold/15">
-            <span class="leading-none js-cd-hrs">03</span>
-          </div>
-          <span class="font-bold text-gold text-sm">:</span>
-          <div class="flex flex-col items-center rounded-lg bg-maroon-deep/85 font-mono font-bold text-gold shadow-inner min-w-[34px] px-1.5 py-1 text-xs sm:text-sm border border-gold/15">
-            <span class="leading-none js-cd-min">59</span>
-          </div>
-          <span class="font-bold text-gold text-sm">:</span>
-          <div class="flex flex-col items-center rounded-lg bg-maroon-deep/85 font-mono font-bold text-gold shadow-inner min-w-[34px] px-1.5 py-1 text-xs sm:text-sm border border-gold/15">
-            <span class="leading-none js-cd-sec">55</span>
-          </div>
+        <div class="flex items-center gap-2.5 font-mono text-sm font-bold tracking-wider text-gold-bright" aria-label="Offer countdown timer">
+          <span class="js-cd-hrs">03</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-min">59</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-sec">55</span>
         </div>
-
-        <button type="button" data-open-checkout class="inline-flex items-center gap-1 rounded-full bg-gold-gradient px-3.5 py-1 text-xs font-bold text-maroon-deep shadow-sm transition-transform hover:scale-105 active:scale-95">
-          Claim ₹99 Offer &rarr;
-        </button>
       </div>
     </div>
 
@@ -239,14 +228,17 @@
       <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 sm:px-6 md:py-20 lg:grid-cols-12 lg:gap-12">
         <!-- Left Copy -->
         <div class="lg:col-span-7 text-center lg:text-left">
-          <div class="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-            <span class="inline-flex items-center gap-1.5 rounded-full border border-gold/35 bg-maroon-deep/70 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-bright">
-              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+          <div class="flex flex-col items-center justify-center gap-3.5 lg:items-start">
+            <span class="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-maroon-deep/55 px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-bright">
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
               </svg>
               Limited Time Spiritual Offer
             </span>
-            <span class="inline-flex items-center rounded-full border border-cream/25 bg-cream/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-cream">
+            <span class="inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/20 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-bright">
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
               English Edition
             </span>
           </div>
@@ -258,31 +250,31 @@
           </h1>
 
           <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-cream/80 sm:text-lg lg:mx-0">
-            Access the sacred <strong class="font-semibold text-cream">4 Vedas + 18 Puranas</strong> in premium digital PDF format — English Edition, read anytime, anywhere, on any device.
+            Access the sacred <strong class="font-semibold text-gold-bright">4 Vedas + 18 Puranas</strong> in premium digital PDF format — <strong class="font-semibold text-gold-bright">English Edition</strong>, read anytime, anywhere, on any device.
           </p>
 
           <!-- 4 Hero Feature Checks -->
           <ul class="mx-auto mt-7 grid max-w-xl grid-cols-1 gap-3 text-left sm:grid-cols-2 lg:mx-0">
             <li class="flex items-start gap-2.5 text-sm text-cream/90">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gold/20 text-gold-bright">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
                 <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
               </span>
               <span>Ancient knowledge preserved digitally</span>
             </li>
             <li class="flex items-start gap-2.5 text-sm text-cream/90">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gold/20 text-gold-bright">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
                 <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
               </span>
               <span>Easy mobile, tablet &amp; laptop access</span>
             </li>
             <li class="flex items-start gap-2.5 text-sm text-cream/90">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gold/20 text-gold-bright">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
                 <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
               </span>
               <span>Lifetime access — yours forever</span>
             </li>
             <li class="flex items-start gap-2.5 text-sm text-cream/90">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gold/20 text-gold-bright">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
                 <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
               </span>
               <span>Instant download after purchase</span>
